@@ -1,0 +1,19 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    margin: 40px;
+}
+input{
+    padding: 8px;
+    margin: 5px;
+}
+button{
+    padding: 8px 15px;
+    cursor: pointer;
+}
+table{
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+th,td{
+    padding: 10px;
+}

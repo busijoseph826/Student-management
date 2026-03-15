@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Student Management</h1>
+
+<h2>Add Student</h2>
+
+<form id="studentForm">
+    <input type="text" id="name" placeholder="Name" required>
+    <input type="email" id="email" placeholder="Email" required>
+    <input type="text" id="course" placeholder="Course" required>
+    <input type="date" id="enrollmentDate">
+
+    <button type="submit">Add Student</button>
+</form>
+
+<h2>Student List</h2>
+
+<table border="2">
+<thead>
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Email</th>
+<th>Course</th>
+</tr>
+</thead>
+
+<tbody id="studentTable"></tbody>
+
+</table>
+
+<script src="script.js"></script>
+
+</body>
+</html>
